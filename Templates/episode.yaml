@@ -1,0 +1,27 @@
+# بيانات الحلقة: غيّر القيم هنا وبس، ومش محتاج تفتح أي كود.
+
+project_name: my-episode
+
+# ملف التعليق الصوتي (من مرحلة Audio)
+narration: input/narration.wav
+
+# مجلد صور المشاهد (من مرحلة Visuals) — سمّيها img001.jpg, img002.jpg ...
+images_dir: input/images
+
+# عدد ثواني كل صورة لو مشيت على التقسيم الافتراضي
+seconds_per_image: 5
+
+# مقاس الفيديو: 1920x1080 أفقي، أو 1080x1920 للريلز
+resolution: 1920x1080
+
+fps: 30
+
+# تفريغ تلقائي للترجمة من الصوت (yes / no)
+make_subtitles: yes
+
+# لغة التعليق الصوتي (ar / en ...) وسرعة ودقة التفريغ
+language: ar
+whisper_model: small
+
+# مجلد الناتج
+output_dir: output
