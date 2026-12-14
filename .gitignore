@@ -1,0 +1,30 @@
+# بايثون
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# أسرار وبيانات خاصة (ممنوع ترفع)
+.env
+*.local
+secrets.*
+credentials.*
+
+# مخرجات ومؤقتات
+output/
+temp/
+*.tmp
+.DS_Store
+
+# موديلات وملفات كبيرة (متخزنهاش في git)
+*.onnx
+*.safetensors
+*.ckpt
+*.pth
+
+# وسائط خام
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
